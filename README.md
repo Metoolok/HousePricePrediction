@@ -116,21 +116,21 @@ The model is trained on a real estate dataset containing features such as:
 
 ## 📈 Model Performance
 
-Example metrics:
+Results of the model in this repository, on 34,678 test listings ([models/metrics.json](models/metrics.json)):
 
-- **R² Score:** ~0.93
-- **MAE:** ~₹ 8-9 Lakhs
-- **RMSE:** ~₹ 25 Lakhs
+- **R² Score:** 0.889
+- **MAE:** ~₹ 15.1 Lakhs
+- **RMSE:** ~₹ 34.0 Lakhs
 
-(Exact values depend on dataset version)
+(Values change with the dataset version and model size)
 
 ---
 
 ## 🛠️ Installation
 
 ```bash
-git clone https://github.com/Metoolok/MachineLearningProjects1.git
-cd housepriceprediction
+git clone https://github.com/Metoolok/HousePricePrediction.git
+cd HousePricePrediction
 pip install -r requirements.txt
 ```
 
