@@ -146,7 +146,7 @@ with right:
     car_parking = st.selectbox("Car Parking", car_parking_options)
     ownership = st.selectbox("Ownership", ownership_options)
 
-predict_btn = st.button("Predict", use_container_width=True)
+predict_btn = st.button("Predict", width="stretch")
 
 if predict_btn:
     if current_floor > total_floor:
@@ -182,7 +182,7 @@ if predict_btn:
             r2.metric("Price per sqft", format_inr(price_per_sqft))
 
             with st.expander("Input Data"):
-                st.dataframe(input_df, use_container_width=True)
+                st.dataframe(input_df, width="stretch")
 
         except Exception as e:
             st.error(f"Prediction failed: {e}")

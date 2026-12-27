@@ -1,6 +1,7 @@
 data/
-house_pricess.csv
 __pycache__/
 *.pyc
 logs/
 .venv/
+.idea/
+.pytest_cache/
